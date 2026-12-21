@@ -1,0 +1,116 @@
+{
+  "id": "tenko.panel.shortcuts",
+  "name": "Shortcut Editor quick actions",
+  "version": "0.4.2",
+  "description": "Arrange the Shortcut Editor. Choose how its rows are ordered, which details they show and in what order, Delete and Edit on your own shortcuts, where the heading bar and the create or edit form sit, and the form's field order, labels and buttons. Tenko checks every form and saves, deletes or records keys only when you click.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "shortcuts"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Shortcut Editor quick actions",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "find",
+          "options": [
+            {
+              "value": "find",
+              "label": "Find and edit"
+            },
+            {
+              "value": "browse",
+              "label": "Browse the list"
+            },
+            {
+              "value": "personal",
+              "label": "Personal first"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "find",
+              "label": "Find"
+            },
+            {
+              "value": "personal",
+              "label": "My shortcuts"
+            },
+            {
+              "value": "first",
+              "label": "Start"
+            },
+            {
+              "value": "last",
+              "label": "End"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "shortcuts",
+      "description": "Look up or customize keyboard shortcuts, command bindings and shortcut groups.",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcut editor",
+        "hotkey",
+        "key binding",
+        "command shortcut"
+      ],
+      "domains": [
+        "settings",
+        "navigation"
+      ]
+    }
+  }
+}

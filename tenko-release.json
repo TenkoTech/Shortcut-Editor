@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.shortcuts",
+  "tag": "v0.4.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8597,
+      "sha256": "1ab171b745639ea113d4653c0680c7a03dd134593391227cb9912a04c4206fb8"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 228,
+      "sha256": "c10a8eeae2f612365adfdbde37b474b87a23af8dbbade91f0fc13bf5f4a11a91"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2236,
+      "sha256": "b1a5acfc259e04b5eb7bf8f7f8a61c0edd95ebffadf7b3fbc19f3427e2c91c1e"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2967,
+      "sha256": "9c4ffe07c607689e2e00cb4e858cef82b01246e40fe8a5f67fe5332f1e953b47"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 12407,
+      "sha256": "1421e758927ffcbaf4e8356720c5188c6f666f288033efbf8d160c44e8d6a932"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "6b92adf70645150d5ff841895ad866a82b200414dfa0b1b7f0fbee00a4483e66.json",
+      "bytes": 30737,
+      "sha256": "6b92adf70645150d5ff841895ad866a82b200414dfa0b1b7f0fbee00a4483e66"
+    },
+    {
+      "path": "tenko.panel.shortcuts-0.4.2.tar.gz",
+      "bytes": 73509,
+      "sha256": "f8401c2ea37f1ac656b2d17b7ee020e9c20ecf34eb8cb76a5b10c3b0bb5b8307"
+    }
+  ]
+}
