@@ -1,9 +1,22 @@
 {
   "id": "tenko.panel.shortcuts",
   "name": "Shortcut Editor quick actions",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Shortcut Editor. Choose how its rows are ordered, which details they show and in what order, Delete and Edit on your own shortcuts, where the heading bar and the create or edit form sit, and the form's field order, labels and buttons. Tenko checks every form and saves, deletes or records keys only when you click.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ],
+    "optional": [
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
